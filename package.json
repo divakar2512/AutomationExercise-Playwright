@@ -1,0 +1,23 @@
+{
+  "name": "automationexercise-playwright-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:tc01-13": "playwright test tests/ui/01-registration-login.spec.ts tests/ui/02-contact-navigation-products.spec.ts tests/ui/03-search-subscription-cart.spec.ts",
+    "test:tc14-26": "playwright test tests/ui/04-checkout-orders.spec.ts tests/ui/05-categories-brands-reviews.spec.ts tests/ui/06-recommended-address-invoice-scroll.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "dotenv": "^16.4.7"
+  }
+}
